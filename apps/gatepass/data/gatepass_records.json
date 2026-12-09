@@ -1,5 +1,66 @@
 [
   {
+    "pass_id": "GP-20261209174918-M92",
+    "created_at": "2026-12-09 17:49:18",
+    "code": "M92",
+    "name": "M92-ABBAJ-O3-E-1",
+    "floor": "3RD FLOOR",
+    "department": "KARIGAR (STITCHING)",
+    "date": "09/12/2026",
+    "int_no": "02",
+    "out_time": "5:07 PM",
+    "in_time": "",
+    "reason": "Personal Work",
+    "sign_permission": "GHANSHYAM BHAI",
+    "sign_checking": "MADAN BHAI",
+    "sign_issued": "MADAN BHAI",
+    "sign_rafik": "GHANSHYAM BHAI",
+    "sign_ghanshyam": "MADAN BHAI",
+    "sign_jeel": "MADAN BHAI",
+    "checklist": {
+      "small_cutter": true,
+      "scissor": true,
+      "stool": true,
+      "id_card": true
+    },
+    "has_pending_mall": true,
+    "total_pending_pcs": 7,
+    "sti_pending_pcs": 6,
+    "alter_pending_pcs": 1,
+    "pending_items": [
+      {
+        "process": "Alter Issue",
+        "process_short": "ALTER",
+        "lot_no": "04202SO-PO-URGENT",
+        "barcode_no": "F1613195:C",
+        "item_name": "WD1569",
+        "sku_code": "WD1569-S",
+        "size": "S",
+        "bal_qty": 1,
+        "date": "08-12-2026",
+        "voucher_no": "22457/ALTISS",
+        "emp_name": "M92-ABBAJ-O3-E-1"
+      },
+      {
+        "process": "Stitching Issue",
+        "process_short": "STI",
+        "lot_no": "14085A-PO",
+        "barcode_no": "F1313335",
+        "item_name": "WD1334",
+        "sku_code": "WD1334-S",
+        "size": "S",
+        "bal_qty": 6,
+        "date": "16-10-2026",
+        "voucher_no": "30065/STI",
+        "emp_name": "M92-ABBAJ-O3-E-1"
+      }
+    ],
+    "pending_items_count": 2,
+    "is_reprint": false,
+    "reprint_count": 0,
+    "created_by": "JEEL VAGHANI"
+  },
+  {
     "pass_id": "GP-20261209171826-M184",
     "created_at": "2026-12-09 17:18:26",
     "code": "M184",
